@@ -1,0 +1,14 @@
+|  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  * |
+|  Job ID: 2311510                            
+|  Job iniciado em: qui dez  3 15:27:59 -03 2026                                  
+|  Executando no no: r2n12.npad.internal                             
+|  GPUs alocadas: N/A               
+|  Reavaliando checkpoint (DATA_MODE=medium, EVAL_BATCH_SIZE=1) |
+|  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  * |
+Device: cpu
+Data mode: medium | Epochs: 20 | Batch size: 32 (accum=1) | Workers: 3
+Métricas perceptuais opcionais: {'stoi': True, 'pesq': True}
+
+Extração concluída (mode='medium') -> data/cetuc_medium
+Locutores: 101 (reaproveitados do disco: 101) | Áudios (.wav): 20200 | Tempo: 0.40s
+Parâmetros treináveis: 7,762,465

@@ -1,0 +1,46 @@
+|  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  * |
+|  Job ID: 2310382                            
+|  Job iniciado em: qua dez  2 22:22:04 -03 2026                                  
+|  Executando no no: gpunode2.npad.internal                             
+|  GPUs alocadas: 0               
+Wed Dec  2 22:22:09 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 560.35.03              Driver Version: 560.35.03      CUDA Version: 12.6     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-80GB          Off |   00000000:01:00.0 Off |                    0 |
+| N/A   37C    P0             66W /  500W |       1MiB /  81920MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+|  Reavaliando checkpoint (DATA_MODE=medium, EVAL_BATCH_SIZE=1) |
+|  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  * |
+Device: cuda (NVIDIA A100-SXM4-80GB)
+Data mode: medium | Epochs: 20 | Batch size: 32 (accum=1) | Workers: 5
+Métricas perceptuais opcionais: {'stoi': False, 'pesq': False}
+
+Extração concluída (mode='medium') -> data/cetuc_medium
+Locutores: 101 (reaproveitados do disco: 101) | Áudios (.wav): 20200 | Tempo: 0.77s
+Parâmetros treináveis: 7,762,465
+
+=== Resumo Geral no Test ===
+SI-SDR (dB)               | Antes:  9.936 -> Depois: 20.093 (Δ = +10.157)
+SNR (dB)                  | Antes:  9.968 -> Depois: 19.480 (Δ = +9.512)
+LSD (dB, menor melhor)    | Antes:  1.800 -> Depois:  0.720 (Δ = -1.080)
+Amostra 0 | Anesia_F040 (F040-0000.wav) | SI-SDR: 4.93 -> 11.72 dB (Δ=+6.79 dB)
+Amostra 1 | Anesia_F040 (F040-0001.wav) | SI-SDR: 4.86 -> 11.27 dB (Δ=+6.41 dB)
+
+Execução concluída! Resultados salvos em: /home/asgmoreira/Sync/Project_A3/output/medium
+|  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  * |
+|  Job finalizado em: qua dez  2 22:26:01 -03 2026 (exit code: 0)        
+|  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  * |

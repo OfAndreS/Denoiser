@@ -1,0 +1,58 @@
+|  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  * |
+|  Job ID: 2311515                            
+|  Job iniciado em: qui dez  3 15:32:56 -03 2026                                  
+|  Executando no no: gpunode0.npad.internal                             
+|  GPUs alocadas: 0               
+Thu Dec  3 15:33:05 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 560.35.03              Driver Version: 560.35.03      CUDA Version: 12.6     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Tesla V100-SXM2-16GB           Off |   00000000:09:00.0 Off |                    0 |
+| N/A   27C    P0             38W /  300W |       1MiB /  16384MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+|  Reavaliando checkpoint (DATA_MODE=medium, EVAL_BATCH_SIZE=1) |
+|  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  * |
+Device: cuda (Tesla V100-SXM2-16GB)
+Data mode: medium | Epochs: 20 | Batch size: 32 (accum=1) | Workers: 5
+Métricas perceptuais opcionais: {'stoi': True, 'pesq': True}
+
+Extração concluída (mode='medium') -> data/cetuc_medium
+Locutores: 101 (reaproveitados do disco: 101) | Áudios (.wav): 20200 | Tempo: 21.25s
+Parâmetros treináveis: 7,762,465
+
+=== Resumo Geral no Test ===
+SI-SDR (dB)               | Antes:  9.936 -> Depois: 20.093 (Δ = +10.157, n=2000)
+SNR (dB)                  | Antes:  9.968 -> Depois: 19.480 (Δ = +9.512, n=2000)
+LSD (dB, menor melhor)    | Antes:  1.800 -> Depois:  0.720 (Δ = -1.080, n=2000)
+STOI (0-1)                | Antes:  0.825 -> Depois:  0.885 (Δ = +0.060, n=240)
+PESQ (-0.5 a 4.5)         | Antes:  1.899 -> Depois:  3.234 (Δ = +1.335, n=240)
+
+=== Resumo por Tipo de Ruído (Test) ===
+brown    (n= 474) | ΔSI-SDR=+15.13 dB | ΔSNR=+12.99 dB | ΔLSD= -0.05 dB | ΔSTOI=+0.002 | ΔPESQ=+0.201
+hum      (n= 528) | ΔSI-SDR= +9.51 dB | ΔSNR= +9.50 dB | ΔLSD= -1.22 dB | ΔSTOI=+0.054 | ΔPESQ=+1.795
+pink     (n= 478) | ΔSI-SDR= +7.16 dB | ΔSNR= +6.52 dB | ΔLSD= -1.25 dB | ΔSTOI=+0.084 | ΔPESQ=+1.442
+white    (n= 520) | ΔSI-SDR= +9.04 dB | ΔSNR= +9.10 dB | ΔLSD= -1.73 dB | ΔSTOI=+0.081 | ΔPESQ=+1.644
+
+=== Resumo por Gênero (Test) ===
+F        (n=1000) | ΔSI-SDR=+11.00 dB | ΔSNR=+10.43 dB | ΔLSD= -1.06 dB | ΔSTOI=+0.048 | ΔPESQ=+1.385
+M        (n=1000) | ΔSI-SDR= +9.32 dB | ΔSNR= +8.59 dB | ΔLSD= -1.10 dB | ΔSTOI=+0.071 | ΔPESQ=+1.285
+Amostra 0 | Anesia_F040 (F040-0000.wav) | SI-SDR: 4.93 -> 11.72 dB (Δ=+6.79 dB)
+Amostra 1 | Anesia_F040 (F040-0001.wav) | SI-SDR: 4.86 -> 11.27 dB (Δ=+6.41 dB)
+
+Execução concluída! Resultados salvos em: /home/asgmoreira/Sync/Project_A3/output/medium
+|  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  * |
+|  Job finalizado em: qui dez  3 15:45:07 -03 2026 (exit code: 0)        
+|  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  * |

@@ -1,0 +1,173 @@
+|  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  * |
+|  Job ID: 2310215                            
+|  Job iniciado em: qua dez  2 21:28:21 -03 2026                                  
+|  Executando no no: gpunode2.npad.internal                             
+|  GPUs alocadas: 0               
+Wed Dec  2 21:28:21 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 560.35.03              Driver Version: 560.35.03      CUDA Version: 12.6     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-80GB          Off |   00000000:01:00.0 Off |                    0 |
+| N/A   37C    P0             66W /  500W |       1MiB /  81920MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+|  Iniciando execucao: python -u -m src (DATA_MODE=medium) |
+|  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  * |
+Device: cuda (NVIDIA A100-SXM4-80GB)
+Data mode: medium | Epochs: 20 | Batch size: 32 (accum=1) | Workers: 5
+Métricas perceptuais opcionais: {'stoi': False, 'pesq': False}
+Extraindo 101 locutores em paralelo (6 workers)...
+[medium][train] Alcione_F018: 200 pares extraídos
+[medium][train] Aislam_M001: 200 pares extraídos
+[medium][train] Alexandra_F010: 200 pares extraídos
+[medium][train] AnaVarela_F042: 200 pares extraídos
+[medium][train] Alessandra_F045: 200 pares extraídos
+[medium][train] AdrianaMalta_F049: 200 pares extraídos
+[medium][train] ClaudiaMoraes_F023: 200 pares extraídos
+[medium][train] Benita_F008: 200 pares extraídos
+[medium][train] Aurea_F036: 200 pares extraídos
+[medium][train] AndreiaSoares_F032: 200 pares extraídos
+[medium][train] Andrea_F003: 200 pares extraídos
+[medium][train] Carla_F035: 200 pares extraídos
+[medium][train] Cristiane_F007: 200 pares extraídos
+[medium][train] Custodia_F033: 200 pares extraídos
+[medium][train] DanielRientes_M040: 200 pares extraídos
+[medium][train] DenizeRamos_F039: 200 pares extraídos
+[medium][train] Diego_M026: 200 pares extraídos
+[medium][train] EdsonCabral_M023: 200 pares extraídos
+[medium][train] EduardoDuque_M039: 200 pares extraídos
+[medium][train] EduardoTardin_M022: 200 pares extraídos
+[medium][train] EduardoPereira_M016: 200 pares extraídos
+[medium][train] Elson_M007: 200 pares extraídos
+[medium][train] FabioCorrea_M032: 200 pares extraídos
+[medium][train] Emigoncalvez_M020: 200 pares extraídos
+[medium][train] FatimaTurano_F020: 200 pares extraídos
+[medium][train] Flavia_F047: 200 pares extraídos
+[medium][train] FranciscoChagas_M034: 200 pares extraídos
+[medium][train] FranciscoEmilio_M044: 200 pares extraídos
+[medium][train] Geruza_F006: 200 pares extraídos
+[medium][train] Gilberto_M018: 200 pares extraídos
+[medium][train] Helen_F043: 200 pares extraídos
+[medium][train] Henrique_M030: 200 pares extraídos
+[medium][train] Ieda_F014: 200 pares extraídos
+[medium][train] JacksonBarbosa_M048: 200 pares extraídos
+[medium][train] Joel_M017: 200 pares extraídos
+[medium][train] IvanMariano_M008: 200 pares extraídos
+[medium][train] JonatasPortugal_M031: 200 pares extraídos
+[medium][train] Jair_M021: 200 pares extraídos
+[medium][train] JonatasRibeiro_M041: 200 pares extraídos
+[medium][train] Jailson_M003: 200 pares extraídos
+[medium][train] JulioFaustino_M005: 200 pares extraídos
+[medium][train] Jonatas_M009: 200 pares extraídos
+[medium][train] Juliana_F028: 200 pares extraídos
+[medium][train] JorgeHumberto_M042: 200 pares extraídos
+[medium][train] JoseIldo_M024: 200 pares extraídos
+[medium][train] Lila_F017: 200 pares extraídos
+[medium][train] LucasSabino9_M033: 200 pares extraídos
+[medium][train] LeonaRodrigues_F022: 200 pares extraídos
+[medium][train] LuisGustavo_M049: 200 pares extraídos
+[medium][train] Marcio_M011: 200 pares extraídos
+[medium][train] Madel_F002: 200 pares extraídos
+[medium][train] MarcosBittencourt_M006: 200 pares extraídos
+[medium][train] MarcosImbuzeiro_M036: 200 pares extraídos
+[medium][train] Marta_F009: 200 pares extraídos
+[medium][train] Mariana_F024: 200 pares extraídos
+[medium][train] MarioJr._M014: 200 pares extraídos
+[medium][train] Milena_F044: 200 pares extraídos
+[medium][train] MyrzaWanderley_F051: 200 pares extraídos
+[medium][train] Nathalia_F037: 200 pares extraídos
+[medium][train] NA_F005: 200 pares extraídos
+[medium][train] Paula_F026: 200 pares extraídos
+[medium][train] Oswaldo_M012: 200 pares extraídos
+[medium][train] Paulinho_M000: 200 pares extraídos
+[medium][train] PauloCampos_M038: 200 pares extraídos
+[medium][train] Pedro_M028: 200 pares extraídos
+[medium][train] PedroHenrique_M045: 200 pares extraídos
+[medium][train] PriscilaTerra_F004: 200 pares extraídos
+[medium][train] Regina_F013: 200 pares extraídos
+[medium][train] RenatoPeres_M010: 200 pares extraídos
+[medium][train] Rose_F030: 200 pares extraídos
+[medium][train] Rogerio_M035: 200 pares extraídos
+[medium][train] Roseoliveira_F048: 200 pares extraídos
+[medium][train] SHEILA_F031: 200 pares extraídos
+[medium][train] SandraRocha_F011: 200 pares extraídos
+[medium][train] SilvanaFerreira_F012: 200 pares extraídos
+[medium][train] SandraCipriano_F015: 200 pares extraídos
+[medium][train] TatianaRuback_F038: 200 pares extraídos
+[medium][train] TerezaSpedo_F041: 200 pares extraídos
+[medium][dev] CeCiliaBulcao_F021: 200 pares extraídos
+[medium][train] Tulio_M027: 200 pares extraídos
+[medium][train] Walace_M004: 200 pares extraídos
+[medium][dev] CarolinaMagalhaes_F050: 200 pares extraídos
+[medium][train] camillaWagner_F025: 200 pares extraídos
+[medium][dev] JeanCarlos_M019: 200 pares extraídos
+[medium][dev] Gabriela_F034: 200 pares extraídos
+[medium][dev] IvoneAmitrano_F000: 200 pares extraídos
+[medium][dev] LuizCarlos_M029: 200 pares extraídos
+[medium][dev] HenriqueMafra_M046: 200 pares extraídos
+[medium][dev] Patricia_F001: 200 pares extraídos
+[medium][dev] Rodrigo_M043: 200 pares extraídos
+[medium][test] Anesia_F040: 200 pares extraídos
+[medium][dev] SallesAbi-Abib_M047: 200 pares extraídos
+[medium][test] AnnaPerez_F046: 200 pares extraídos
+[medium][test] DanielRibeiro_M002: 200 pares extraídos
+[medium][test] ConceicaoAbdulatif_F016: 200 pares extraídos
+[medium][test] LuanaEsterLuna_F019: 200 pares extraídos
+[medium][test] Narhua_F029: 200 pares extraídos
+[medium][test] PauloSiqueira_Papus_M015: 200 pares extraídos
+[medium][test] Marcosvictor_M037: 200 pares extraídos
+[medium][test] Rafael_M013: 200 pares extraídos
+[medium][test] jorge_M025: 200 pares extraídos
+
+Extração concluída (mode='medium') -> data/cetuc_medium
+Locutores: 101 (reaproveitados do disco: 0) | Áudios (.wav): 20200 | Tempo: 538.10s
+
+=== Resumo EDA (CETUC) ===
+train | locutores= 81 | áudios= 16200 | duração média=5.28s (min=2.22s, max=16.38s) | total=23.74h
+dev   | locutores= 10 | áudios=  2000 | duração média=5.08s (min=2.10s, max=10.34s) | total=2.82h
+test  | locutores= 10 | áudios=  2000 | duração média=5.35s (min=2.21s, max=11.52s) | total=2.97h
+Parâmetros treináveis: 7,762,465
+[Epoch 01/20] (67.5s) train_loss=0.0389 | val_loss=-0.1459 | val SI-SDR=19.86 dB (Δ=+9.75 dB, ΔSNR=+9.56 dB)
+[Epoch 02/20] (68.1s) train_loss=-0.1108 | val_loss=-0.1824 | val SI-SDR=20.15 dB (Δ=+10.04 dB, ΔSNR=+9.83 dB)
+[Epoch 03/20] (59.9s) train_loss=-0.1370 | val_loss=-0.1966 | val SI-SDR=20.20 dB (Δ=+10.09 dB, ΔSNR=+9.87 dB)
+[Epoch 04/20] (56.2s) train_loss=-0.1614 | val_loss=-0.2156 | val SI-SDR=20.36 dB (Δ=+10.25 dB, ΔSNR=+10.03 dB)
+[Epoch 05/20] (56.9s) train_loss=-0.1719 | val_loss=-0.2187 | val SI-SDR=20.33 dB (Δ=+10.22 dB, ΔSNR=+10.00 dB)
+[Epoch 06/20] (57.2s) train_loss=-0.1832 | val_loss=-0.2247 | val SI-SDR=20.43 dB (Δ=+10.32 dB, ΔSNR=+10.10 dB)
+[Epoch 07/20] (57.4s) train_loss=-0.1976 | val_loss=-0.2117 | val SI-SDR=20.41 dB (Δ=+10.30 dB, ΔSNR=+10.05 dB)
+[Epoch 08/20] (56.9s) train_loss=-0.1937 | val_loss=-0.2287 | val SI-SDR=20.49 dB (Δ=+10.38 dB, ΔSNR=+10.16 dB)
+[Epoch 09/20] (56.5s) train_loss=-0.2096 | val_loss=-0.2336 | val SI-SDR=20.62 dB (Δ=+10.51 dB, ΔSNR=+10.27 dB)
+[Epoch 10/20] (57.0s) train_loss=-0.2194 | val_loss=-0.2317 | val SI-SDR=20.59 dB (Δ=+10.48 dB, ΔSNR=+10.24 dB)
+[Epoch 11/20] (55.8s) train_loss=-0.2299 | val_loss=-0.2481 | val SI-SDR=20.68 dB (Δ=+10.57 dB, ΔSNR=+10.32 dB)
+[Epoch 12/20] (56.2s) train_loss=-0.2371 | val_loss=-0.2512 | val SI-SDR=20.68 dB (Δ=+10.57 dB, ΔSNR=+10.33 dB)
+[Epoch 13/20] (56.5s) train_loss=-0.2330 | val_loss=-0.2557 | val SI-SDR=20.69 dB (Δ=+10.58 dB, ΔSNR=+10.34 dB)
+[Epoch 14/20] (57.2s) train_loss=-0.2268 | val_loss=-0.2476 | val SI-SDR=20.71 dB (Δ=+10.60 dB, ΔSNR=+10.35 dB)
+[Epoch 15/20] (56.1s) train_loss=-0.2404 | val_loss=-0.2574 | val SI-SDR=20.70 dB (Δ=+10.59 dB, ΔSNR=+10.35 dB)
+[Epoch 16/20] (55.5s) train_loss=-0.2429 | val_loss=-0.2579 | val SI-SDR=20.72 dB (Δ=+10.61 dB, ΔSNR=+10.37 dB)
+[Epoch 17/20] (56.4s) train_loss=-0.2521 | val_loss=-0.2594 | val SI-SDR=20.73 dB (Δ=+10.62 dB, ΔSNR=+10.38 dB)
+[Epoch 18/20] (55.5s) train_loss=-0.2456 | val_loss=-0.2609 | val SI-SDR=20.74 dB (Δ=+10.63 dB, ΔSNR=+10.39 dB)
+[Epoch 19/20] (56.7s) train_loss=-0.2409 | val_loss=-0.2644 | val SI-SDR=20.73 dB (Δ=+10.62 dB, ΔSNR=+10.38 dB)
+[Epoch 20/20] (56.7s) train_loss=-0.2533 | val_loss=-0.2662 | val SI-SDR=20.75 dB (Δ=+10.64 dB, ΔSNR=+10.40 dB)
+
+=== Resumo Geral no Test ===
+SI-SDR (dB)               | Antes:  9.936 -> Depois: 14.593 (Δ = +4.657)
+SNR (dB)                  | Antes:  9.968 -> Depois: 13.874 (Δ = +3.906)
+LSD (dB, menor melhor)    | Antes:  1.800 -> Depois:  1.698 (Δ = -0.101)
+Amostra 0 | Anesia_F040 (F040-0000.wav) | SI-SDR: 4.93 -> 11.72 dB (Δ=+6.79 dB)
+Amostra 1 | Anesia_F040 (F040-0001.wav) | SI-SDR: 4.86 -> 11.27 dB (Δ=+6.41 dB)
+
+Execução concluída! Resultados salvos em: /home/asgmoreira/Sync/Project_A3/output/medium
+|  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  * |
+|  Job finalizado em: qua dez  2 22:00:00 -03 2026 (exit code: 0)        
+|  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  *  * |

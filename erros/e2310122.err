@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/asgmoreira/Sync/Project_A3/src/__main__.py", line 3, in <module>
+    from src.train import main
+  File "/home/asgmoreira/Sync/Project_A3/src/train.py", line 16, in <module>
+    import matplotlib
+ModuleNotFoundError: No module named 'matplotlib'
